@@ -6,7 +6,7 @@
 
 NSH 是由 Longbridge 开发的原生 UI 框架，支持以 Rust、TSX 或两者结合编写应用，也可嵌入现有应用。框架支持的平台不等于每个应用实际支持的平台，以下以各项目的说明为准。
 
-**最近核实：2026-11-05。** 当前收录 **20 个应用项目**（包含开发中项目），另列 **4 个演示／原型**。这是一份公开资料清单，不代表已穷尽生态或对应用做过安装测试。
+**最近核实：2026-12-12。** 当前收录 **37 个应用项目**（包含开发中项目），另列 **4 个演示／原型**。这是一份公开资料清单，不代表已穷尽生态或对应用做过安装测试。
 
 ## 目录
 
@@ -31,6 +31,16 @@ NSH 是由 Longbridge 开发的原生 UI 框架，支持以 Rust、TSX 或两者
 | **Toolbook** | 把 JSON、JWT、正则、HTTP 等工具写成 Markdown 代码块，通过 `$name` 传递数据并自动重算；同一笔记也可由 CLI 或 Agent 执行。 | macOS；已有发布包，v1 界面为中文。 | [官网](https://wenlingang.github.io/toolbook/) · [源码与项目说明](https://github.com/wenlingang/toolbook#readme) |
 | **Grok Shell** | 在聊天过程中让模型生成 TSX 模块，编译并热更新为原生交互界面；支持将生成的组件保存为 Mini Apps。 | macOS（AppKit）；源码运行，使用 NSH 分支。 | [源码与技术栈说明](https://github.com/hexuria/grok-shell#tech-stack) |
 | **nshde** | 可在运行时扩展自身的 IDE：Agent 生成组件，保存到可配置存储，再挂载到预览区域；包含编辑器、对象树和 Agent 面板。 | Web；源码运行，使用 Bun 服务端与 NSH Web 界面。 | [源码与项目说明](https://github.com/0x1d/nshde#readme) · [NSH 入口](https://github.com/0x1d/nshde/blob/main/App.tsx) |
+| **Apache Maka** | Agent 工作空间，完整记录每一步操作；工作台界面由 NSH 绘制，终端与桌面外壳共用，另有插件、沙箱与 Computer Use。 | macOS、Windows、Linux；Apache 孵化项目；源码运行，也可通过 CLI 包安装。 | [源码](https://github.com/apache/maka#readme) · [NSH 工作台配置](https://github.com/apache/maka/blob/main/products/maka/workbench/app/nsh.json) |
+| **OpenBitFun** | 开源 Agent 工作空间，2.0 版基于 NSH 重建：桌面、移动与 Web 共用同一套原生界面，配实时链路，另有 CLI／TUI。 | macOS、Windows、Linux、iOS、Android、HarmonyOS、Web；提供发布包，也可源码构建。MIT 许可。 | [官网](https://openbitfun.com/) · [源码](https://github.com/openBitFun/OpenBitFun#readme) · [NSH 前端架构](https://github.com/openBitFun/OpenBitFun/blob/main/docs/architecture/nsh-frontend.md) |
+| **Eta** | 编码 Agent 指挥中心：把 Claude Code、Codex 等放进同一个群聊，配 Git worktree 任务板、依赖计划、自主 Captain 与审批关卡。 | macOS、Windows、Linux、iOS、Android、Web；另有终端客户端。MIT 许可。 | [官网](https://eta.0xfe.tech/) · [源码](https://github.com/0xfe-project/eta#readme) · [官方收录](https://nsh.dev/apps/eta/) |
+| **pansy** | 本地模型网关与桌面应用，让编码 Agent 使用各家提供的模型；在四种 API 协议间转换，密钥失效自动切换，并记录用量。 | Linux、macOS、Windows；本地网关 + NSH 桌面／移动应用。MIT 许可。 | [官网](https://pansyai.dev/) · [源码](https://github.com/pansy-ai/pansy#readme) · [官方收录](https://nsh.dev/apps/pansy/) |
+| **Deskfolk** | 把跨天、多步骤任务交给本机 Agent 驱动的 Bot，提供分栏工作台、任务地图、产物审阅，并在交付前先核验结果。 | macOS 正式版；Windows、Linux 为预览版。MIT 许可；提供发布包。 | [官网](https://blackman99.github.io/deskfolk/) · [源码](https://github.com/Blackman99/deskfolk#readme) · [官方收录](https://nsh.dev/apps/deskfolk/) |
+| **Mister Morph** | 面向 AI Agent 的桌面应用、CLI 与可复用 Go 运行时，含本地后端、Agent 互联、审批与出站策略控制。 | macOS、Linux、Windows；提供桌面发布包，也可源码构建。Apache-2.0 许可。 | [官网](https://mistermorph.com/) · [源码](https://github.com/quailyquaily/mistermorph#readme) · [NSH Console](https://github.com/quailyquaily/mistermorph/tree/master/web/console-nsh) |
+| **Pilo** | Pi 编码 Agent 的桌面客户端，把本地、WSL、SSH 项目汇入同一工作区，展示会话、工具、终端、预览和 Git 差异，Pi 仍运行在项目环境里。 | macOS 开发版；Apache-2.0 许可；源码运行。 | [源码](https://github.com/hsingjui/pilo#readme) · [应用配置](https://github.com/hsingjui/pilo/blob/main/nsh.json) |
+| **Yuri** | 基于 OpenCode 的工作空间，用于编码、助理与定时任务；会话、文件和终端集中一处，可从桌面和手机访问。 | 桌面、iOS、Android、Web、VS Code；MIT 许可；提供发布包。 | [官网](https://useyuri.top/) · [源码](https://github.com/yee94/yuri#readme) · [NSH 包](https://github.com/yee94/yuri/tree/main/packages/nsh) |
+| **pipi** | 原生桌面 Agent 控制面板：在同一窗口驱动 Pi、Claude Code、Codex 等，统一管理登录、密钥、历史与并行会话。 | macOS、Windows、Linux；提供发布包。仓库未明确标注许可。 | [源码](https://github.com/blueberrycongee/pipi#readme) · [官方收录](https://nsh.dev/apps/pipi/) |
+| **Herdr Anywhere** | 手机端 Herdr 客户端：实时终端、Agent 求助提醒、加密连接，Android 上还支持后台通知。 | iOS、Android；MIT 许可；提供发布包。 | [官网](https://herdr-anywhere.jingtao.io/) · [源码](https://github.com/jt-wang/herdr-anywhere#readme) · [应用配置](https://github.com/jt-wang/herdr-anywhere/blob/main/app/nsh.json) |
 
 ## 笔记与文档
 
@@ -52,6 +62,9 @@ StoatMD 的官方展厅介绍仍列 macOS、iOS 和 TestFlight；本表的平台
 | **VeloFiles** | 原生 Windows 文件管理器，支持标签页、双栏与 File Shelf、Git 状态覆盖、云盘与 WSL 浏览、Quick Look（含 3D/PDF）、虚拟压缩包浏览、DiskTree，以及无需 UAC 的 NTFS 搜索。 | Windows 10 / 11（x64）；提供发布包。MIT 许可。 | [源码与文档](https://github.com/shixiaozhong/VeloFiles#readme) · [NSH 应用配置](https://github.com/shixiaozhong/VeloFiles/blob/main/nsh.json) · [发布页](https://github.com/shixiaozhong/VeloFiles/releases) |
 | **我的 Mac 设置和开发工具安装（my-mac-tool）** | 集中管理 macOS 设置、显示器配置、开发工具安装、后台活动与进程规则；使用纯 Rust NSH 界面。 | macOS；已有发布版本。 | [源码与功能说明](https://github.com/gakaki/my-mac-tool#readme) · [NSH 依赖](https://github.com/gakaki/my-mac-tool/blob/main/toolchain-installer/Cargo.toml) |
 | **Omawarden App** | Bitwarden／Vaultwarden 客户端，提供密码库浏览、TOTP、密码与口令生成、SSH 密钥和解锁交互；TSX 界面连接 Rust 引擎。 | 主要目标为 Linux（GTK 4）；其他 NSH 平台处于结构适配范围。**早期实验项目，尚不适合生产使用。** | [源码与项目状态](https://github.com/omawarden/omawarden-app#readme) · [应用配置](https://github.com/omawarden/omawarden-app/blob/main/nsh.json) |
+| **Diving** | 分析容器镜像各层，找出浪费空间、泄露密钥与运行时不匹配；提供层时间线、文件树、树图、镜像对比和 CI 关卡，桌面端使用 NSH 构建。 | macOS、Windows、Linux；Apache-2.0 许可；提供发布包。CLI、Web 与 MCP 服务端共用核心。 | [官网](http://diving.vicanso.dev/) · [源码](https://github.com/vicanso/diving-rs#readme) · [官方收录](https://nsh.dev/apps/diving-rs/) |
+| **Bing 每日壁纸库** | 按日期、地点或标题浏览 Bing 每日壁纸，收藏喜欢的照片，批量下载 4K 原图，并定时更换桌面背景。 | Windows、Linux；GPL-3.0 许可；提供发布包。 | [源码](https://github.com/pandaligx/bing-wallpaper-lib#readme) · [官方收录](https://nsh.dev/apps/bing-wallpaper-lib/) |
+| **GP Connect（GlobalProtect-openconnect）** | 基于 OpenConnect 的 GlobalProtect VPN 客户端；桌面默认使用 Tauri，受支持的 Linux 系统可选 Native Shell 界面。 | Windows、macOS、Linux、FreeBSD、OpenBSD；GPL-3.0。**NSH 仅覆盖可选的 Linux 界面。** | [源码](https://github.com/yuezk/GlobalProtect-openconnect#readme) · [NSH 运行时代码](https://github.com/yuezk/GlobalProtect-openconnect/blob/main/crates/gpapi/src/process/nsh_runtime.rs) |
 
 ## 文件传输与网络
 
@@ -59,6 +72,7 @@ StoatMD 的官方展厅介绍仍列 macOS、iOS 和 TestFlight；本表的平台
 | --- | --- | --- | --- |
 | **Omasend** | 兼容 LocalSend 协议的局域网传输客户端，可发送文件、文件夹、截图、录屏和文本，无需账号或云端上传。 | Linux、macOS、Windows、Android、iOS；公开源码。 | [官网](https://huacnlee.github.io/omasend/) · [源码](https://github.com/huacnlee/omasend) · [官方收录](https://nsh.dev/apps/omasend/) |
 | **TFTP Studio** | 原生桌面 TFTP 客户端与服务端，支持上传／下载、协议选项协商、重试、传输进度及活动日志。 | macOS、Windows、Linux；文档提供源码运行和各平台打包脚本。 | [源码与项目说明](https://github.com/ohmycloud/tftp#readme) · [应用配置](https://github.com/ohmycloud/tftp/blob/master/nsh.json) |
+| **Omamail** | 原生邮件与日历应用，支持多账号和键盘操作，覆盖 Gmail、Outlook、Microsoft 365、HEY、JMAP 与 IMAP，并提供原生通知及系统钥匙串凭据管理。 | Linux、macOS、Windows；MIT 许可；提供发布包。 | [官网](https://huacnlee.github.io/omamail/) · [源码](https://github.com/huacnlee/omamail#readme) · [官方收录](https://nsh.dev/apps/omamail/) |
 
 ## 音乐与游戏
 
@@ -66,6 +80,8 @@ StoatMD 的官方展厅介绍仍列 macOS、iOS 和 TestFlight；本表的平台
 | --- | --- | --- | --- |
 | **Zeedle（NSH 移植版）** | 本地音乐播放器，支持曲库搜索、同步歌词跳转、实时频谱、歌曲元数据和封面编辑；Rust／Rodio 负责音频。 | Windows x64、Linux x64、macOS Apple Silicon；提供便携发布包。 | [NSH 版源码](https://github.com/Jordan-Haidee/zeedle-nsh) · [官方收录](https://nsh.dev/apps/zeedle-nsh/) |
 | **弈境（YI JING）** | 棋类应用，包含五子棋、围棋、六子冲、飞行棋、中国跳棋、国际象棋、中国象棋和军棋，提供 AI 对战、教学、残局与棋谱回放。 | Windows、Linux、macOS、Android、Web 有发布包；iOS 支持本地签名打包，未由 CI 发布。 | [源码与平台说明](https://github.com/ywenhao/gomoku#readme) · [应用配置](https://github.com/ywenhao/gomoku/blob/main/nsh.json) |
+| **Spotish** | 非官方 Spotify 原生客户端：在隐藏浏览器里驱动 Spotify 自带网页播放器，用 NSH 绘制界面，支持音乐驱动着色器和 Omarchy 主题。 | macOS、Linux、Windows；Apache-2.0。**非官方应用；需要 Spotify 账号，不跳过广告。** | [官网](https://huacnlee.github.io/spotish) · [源码](https://github.com/huacnlee/spotish#readme) · [官方收录](https://nsh.dev/apps/spotish/) |
+| **番果（hongguo-desktop）** | 非官方红果短剧客户端：推荐浏览、条件筛选、续播、剧集下载与本地片库。 | Windows、macOS；iOS 和 Android 宿主可从源码构建。**非官方客户端；提供桌面发布包。** | [源码](https://github.com/it00021hot/hongguo-desktop#readme) · [官方收录](https://nsh.dev/apps/guava/) |
 
 Zeedle 此处专指 `zeedle-nsh`；其原始 Zeedle 项目使用 Slint，不作为 NSH 应用重复收录。
 
@@ -83,7 +99,7 @@ Zeedle 此处专指 `zeedle-nsh`；其原始 Zeedle 项目使用 Slint，不作�
 
 ## 演示与原型
 
-以下项目用于学习、验证组件或探索产品，不计入上面的 20 个应用项目。
+以下项目用于学习、验证组件或探索产品，不计入上面的 37 个应用项目。
 
 | 项目 | 内容 | 平台／定位 | 链接与依据 |
 | --- | --- | --- | --- |
@@ -97,7 +113,7 @@ Zeedle 此处专指 `zeedle-nsh`；其原始 Zeedle 项目使用 Slint，不作�
 - [NSH 官网](https://nsh.dev/)：框架介绍与入口。
 - [文档](https://nsh.dev/docs/)：Rust／TSX 开发、平台支持和嵌入方式。
 - [框架源码](https://github.com/longbridge/nsh)：实现与官方示例。
-- [App Stories](https://nsh.dev/apps/)：官方应用展厅；核实时共收录 7 个应用，本清单均已包含。
+- [App Stories](https://nsh.dev/apps/)：官方应用展厅；核实时共收录 59 个应用，本清单已纳入其中星标较高的条目。
 - [Showcase 仓库](https://github.com/longbridge/nsh-showcases)：应用清单、项目介绍与截图，也是核实应用使用 NSH 的主要来源之一。
 
 ## 收录与维护
