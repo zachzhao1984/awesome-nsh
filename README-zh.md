@@ -49,6 +49,7 @@ StoatMD 的官方展厅介绍仍列 macOS、iOS 和 TestFlight；本表的平台
 | -------------------------- | -------------------------------- | --------------------------------- | --------- |
 | **sysmon** | 原生系统监视器，展示 CPU、GPU、内存、磁盘、网络和应用活动，并识别开发服务器、编码助手及 Docker 工作负载。 | macOS、Windows、Linux、iOS、Android；公开源码。 | [源码](https://github.com/huacnlee/sysmon) · [官方收录](https://nsh.dev/apps/sysmon/) |
 | **Disktree** | 使用嵌套矩形树图展示磁盘空间，支持缩放、目录导航及在确认后将选定文件移至系统废纸篓；当前界面为 Rust 实现。 | macOS、Linux；公开源码，有发布包。 | [官网](https://huacnlee.github.io/disktree/) · [源码](https://github.com/huacnlee/disktree) · [官方收录](https://nsh.dev/apps/disktree/) |
+| **VeloFiles** | 原生 Windows 文件管理器，支持标签页、双栏与 File Shelf、Git 状态覆盖、云盘与 WSL 浏览、Quick Look（含 3D/PDF）、虚拟压缩包浏览、DiskTree，以及无需 UAC 的 NTFS 搜索。 | Windows 10 / 11（x64）；提供发布包。MIT 许可。 | [源码与文档](https://github.com/shixiaozhong/VeloFiles#readme) · [NSH 应用配置](https://github.com/shixiaozhong/VeloFiles/blob/main/nsh.json) · [发布页](https://github.com/shixiaozhong/VeloFiles/releases) |
 | **我的 Mac 设置和开发工具安装（my-mac-tool）** | 集中管理 macOS 设置、显示器配置、开发工具安装、后台活动与进程规则；使用纯 Rust NSH 界面。 | macOS；已有发布版本。 | [源码与功能说明](https://github.com/gakaki/my-mac-tool#readme) · [NSH 依赖](https://github.com/gakaki/my-mac-tool/blob/main/toolchain-installer/Cargo.toml) |
 | **Omawarden App** | Bitwarden／Vaultwarden 客户端，提供密码库浏览、TOTP、密码与口令生成、SSH 密钥和解锁交互；TSX 界面连接 Rust 引擎。 | 主要目标为 Linux（GTK 4）；其他 NSH 平台处于结构适配范围。**早期实验项目，尚不适合生产使用。** | [源码与项目状态](https://github.com/omawarden/omawarden-app#readme) · [应用配置](https://github.com/omawarden/omawarden-app/blob/main/nsh.json) |
 
